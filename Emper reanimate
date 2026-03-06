@@ -1070,7 +1070,7 @@ Empyrean = Start({
 	BreakJointsDelay = 0.255,
 	ClickFling = true,
 	DefaultFlingOptions = {
-		HatFling = true,--{ MeshId="", TextureId = ""},
+		HatFling = false,--{ MeshId="", TextureId = ""},
 		Highlight = false,
 		PredictionFling = false,
 		Timeout = 1,
