@@ -1,7 +1,3 @@
--- Made by @emperrrr (Discord)
--- Discord server: https://discord.gg/UJ7YtqadPJ
--- ^^^ do not remove these credits and make sure they're visible please <3
-
 do
 	local Accessories = {}
 
@@ -1068,7 +1064,7 @@ Empyrean = Start({
 	},
 	ApplyDescription = true,
 	BreakJointsDelay = 0.255,
-	ClickFling = true,
+	ClickFling = false,
 	DefaultFlingOptions = {
 		HatFling = false,--{ MeshId="", TextureId = ""},
 		Highlight = false,
@@ -1091,7 +1087,7 @@ Empyrean = Start({
 	SetCameraType = true,
 	SetCharacter = true,
 	SetCollisionGroup = true,
-	SimulationRadius = 2147483647,
+	SimulationRadius = 21474836479,
 	TeleportRadius = 12,
 	UseServerBreakJoints = true,
 })
